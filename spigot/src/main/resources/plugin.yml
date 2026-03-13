@@ -1,0 +1,25 @@
+name: fulcrum
+version: 1.0.0
+description: 163 Plugin
+author: Nirvana
+main: com.nirvana.fulcrum.SpigotLoaderPlugin
+
+commands:
+  fulcrum:
+    description: "A Nirvana provided command."
+    usage: /fulcrum <command>
+  faith:
+    description: "A Nirvana provided command."
+    usage: /faith <command>
+  chat:
+    description: "A Nirvana Chat Send."
+    usage: /chat <message>
+  irc:
+    description: "A Nirvana Chat Send."
+    usage: /irc <message>
+  login:
+    description: "A Nirvana Login."
+    usage: /login <account> <token>
+  l:
+    description: "A Nirvana Login."
+    usage: /l <account> <token>

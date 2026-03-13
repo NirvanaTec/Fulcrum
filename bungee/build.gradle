@@ -1,0 +1,18 @@
+plugins {
+    alias(libs.plugins.shadow)
+}
+
+dependencies {
+    compileOnly('net.md-5:bungeecord-api:1.21-R0.4') {
+        exclude(module: 'bungeecord-protocol')
+    }
+    compileOnly('net.kyori:adventure-platform-bungeecord:4.4.0') {
+        exclude(module: 'adventure-bom')
+        exclude(module: 'adventure-api')
+        exclude(module: 'adventure-nbt')
+    }
+}
+
+artifacts {
+    archives shadowJar
+}

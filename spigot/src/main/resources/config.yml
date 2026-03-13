@@ -1,0 +1,9 @@
+jdbc:
+  url: "sqlite:database.db"
+  account: "admin"
+  password: "123456"
+
+mcLogin:
+  mode: "4399com"
+  account: "nirvana_956470603"
+  password: "123456"

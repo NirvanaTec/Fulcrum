@@ -1,0 +1,5 @@
+name: fulcrum
+version: 1.0.0
+description: 163 Plugin
+author: Nirvana
+main: com.nirvana.fulcrum.BungeeLoaderPlugin
